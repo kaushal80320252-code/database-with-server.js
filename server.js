@@ -4,7 +4,7 @@ const database = require("./database");
 
 app.use(express.json());
 
-// ✅ POST API (Insert Data)
+// POST API (Insert Data)
 app.post("/employees1", (req, res) => {
     const { name, sallary } = req.body;
 
@@ -32,7 +32,7 @@ app.post("/employees1", (req, res) => {
 });
 
 
-// ✅ GET API (Fetch Data)
+//  GET API (Fetch Data)
 app.get("/employees1", (req, res) => {
     const sql = "SELECT * FROM employees1";
 
